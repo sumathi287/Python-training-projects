@@ -1,5 +1,5 @@
 #Python mini projects
-### A collection bigenner friendly - mini projects to practicing,learning
+### A collection bigenner friendly - mini projects to practicing,learning new skills in Python
 
 ## purpose
     -learning basic techniques 
